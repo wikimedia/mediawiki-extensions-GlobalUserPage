@@ -3,11 +3,12 @@
 		"authors": [
 			"Maroen1990",
 			"Meno25",
-			"ديفيد"
+			"ديفيد",
+			"Mohammed Qays"
 		]
 	},
 	"globaluserpage-desc": "جلب تلقائيا صفحات المستخدم من ويكي المركزي",
 	"globaluserpage-editnotice": "هذه الصفحة تعرض حاليا صفحة المستخدم من ويكي آخر. إذا قمت بإنشاء صفحة جديدة هنا، فلن يتم عرض صفحة الويكي الآخر.",
 	"globaluserpage-central-editnotice": "صفحة المستخدم هذه سيتم [https://www.mediawiki.org/wiki/Special:MyLanguage/Help:Extension:GlobalUserPage عرضها] على الويكيات الأخرى لو أن صفحة مستخدم محلية كانت غير موجودة هناك.",
-	"globaluserpage-footer": "ما تراه على هذه الصفحة تم [https://www.mediawiki.org/wiki/Special:MyLanguage/Help:Extension:GlobalUserPage نسخه] من [$2 $2]."
+	"globaluserpage-footer": "ما تراه على هذه الصفحة [https://www.mediawiki.org/wiki/Special:MyLanguage/Help:Extension:GlobalUserPage نُسخ] من [$2 $2]."
 }
