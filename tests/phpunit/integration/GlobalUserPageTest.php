@@ -46,6 +46,7 @@ class GlobalUserPageTest extends MediaWikiIntegrationTestCase {
 			],
 		];
 		$conf->suffixes = [ self::WIKI_DEFINED_IN_SITECONFIGURATION ];
+		$conf->wikis = [ self::WIKI_DEFINED_IN_SITECONFIGURATION ];
 		$this->setMwGlobals( 'wgConf', $conf );
 	}
 
