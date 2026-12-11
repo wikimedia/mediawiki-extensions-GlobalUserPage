@@ -1,8 +1,12 @@
 {
 	"@metadata": {
 		"authors": [
-			"Fierodelveneto"
+			"Fierodelveneto",
+			"Vajotwo"
 		]
 	},
+	"globaluserpage-desc": "Recupera in automàtego łe pàjine utensa da na wiki sentrałe",
+	"globaluserpage-editnotice": "Sta pàjina ła mostra deso na pàjina utensa de n'altra wiki. Se ti crei na nova pàjina cua, no ła mostrarà pì ła pàjina de l'altra wiki.",
+	"globaluserpage-central-editnotice": "Sta pàjina utensa ła vegnarà [https://www.mediawiki.org/wiki/Special:MyLanguage/Help:Extension:GlobalUserPage mostrada] su altre wiki se no ghe xe na pàjina utensa łocałe.",
 	"globaluserpage-footer": "Cheło che te vedi in sta pàjina, el xe sta [https://www.mediawiki.org/wiki/Special:MyLanguage/Help:Extension:GlobalUserPage copià] da [$2 $2]."
 }
