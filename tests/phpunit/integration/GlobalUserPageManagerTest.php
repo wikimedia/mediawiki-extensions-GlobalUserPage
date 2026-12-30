@@ -3,9 +3,9 @@ namespace MediaWiki\GlobalUserPage\Tests\Integration;
 
 use MediaWiki\Config\ServiceOptions;
 use MediaWiki\GlobalUserPage\GlobalUserPageManager;
-use MediaWiki\Linker\LinkTarget;
 use MediaWiki\MainConfigNames;
 use MediaWiki\Tests\User\TempUser\TempUserTestTrait;
+use MediaWiki\Title\LinkTarget;
 use MediaWiki\Title\TitleValue;
 use MediaWiki\User\CentralId\CentralIdLookup;
 use MediaWiki\User\UserIdentity;
